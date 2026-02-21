@@ -1,0 +1,107 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-restaurant-management-game-where-players-run-their-own-cooking-business",
+      "featureTitle": "Create a restaurant management game where players run their own cooking business",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/CookingStation.tsx",
+        "frontend/src/components/GameBoard.tsx",
+        "frontend/src/components/MetricsPanel.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-cooking-mechanics-where-players-can-prepare-and-serve-dishes-to-customers",
+      "featureTitle": "Add cooking mechanics where players can prepare and serve dishes to customers",
+      "files": [
+        "frontend/src/components/CookingStation.tsx",
+        "frontend/src/components/DishMenu.tsx",
+        "frontend/src/components/ServingArea.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-an-upgrade-system-where-players-can-purchase-better-equipment-or-unlock-new-recipes-using-earned-currency",
+      "featureTitle": "Create an upgrade system where players can purchase better equipment or unlock new recipes using earned currency",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/UpgradeCard.tsx",
+        "frontend/src/components/UpgradeShop.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-design-a-vibrant-playful-visual-theme-with-warm-colors-oranges-yellows-reds-and-cartoon-style-graphics-that-evoke-a-fun-restaurant-atmosphere",
+      "featureTitle": "Design a vibrant, playful visual theme with warm colors (oranges, yellows, reds) and cartoon-style graphics that evoke a fun restaurant atmosphere",
+      "files": [
+        "frontend/src/components/GameBoard.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-optimize-the-game-interface-for-touch-interactions-and-smaller-screens-while-remaining-functional-on-desktop-browsers",
+      "featureTitle": "Optimize the game interface for touch interactions and smaller screens while remaining functional on desktop browsers",
+      "files": [
+        "frontend/src/components/CookingStation.tsx",
+        "frontend/src/components/GameBoard.tsx",
+        "frontend/src/components/MetricsPanel.tsx",
+        "frontend/src/components/UpgradeShop.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

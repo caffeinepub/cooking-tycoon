@@ -1,0 +1,152 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Create web-based cooking tycoon game",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create a restaurant management game where players run their own cooking business",
+      "acceptanceCriteria": [
+        "Game displays a restaurant kitchen or cooking area",
+        "Players can interact with cooking stations or equipment",
+        "Game shows basic business metrics (money, customers, etc.)"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Replace the default App component with the game layout that includes the restaurant kitchen background (frontend/public/assets/generated/kitchen-bg.dim_1200x800.png), cooking stations, and business metrics display. Wire in the GameBoard component."
+        },
+        {
+          "path": "frontend/src/components/GameBoard.tsx",
+          "operation": "create",
+          "description": "Create the main 2D game board component that displays the restaurant kitchen using the generated background image (frontend/public/assets/generated/kitchen-bg.dim_1200x800.png). Include cooking stations, equipment areas, and customer service zones with interactive click/tap handlers."
+        },
+        {
+          "path": "frontend/src/components/MetricsPanel.tsx",
+          "operation": "create",
+          "description": "Create a component that displays player metrics including currency balance (fetched via backend.getBalance()), customers served, and current dish preparation status. Use the coin icon (frontend/public/assets/generated/coin-icon.dim_64x64.png) for currency display."
+        },
+        {
+          "path": "frontend/src/components/CookingStation.tsx",
+          "operation": "create",
+          "description": "Create an interactive cooking station component where players can select and prepare dishes. Use the cooking pot icon (frontend/public/assets/generated/cooking-pot-icon.dim_128x128.png) and handle click/tap interactions for starting cooking actions."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Add cooking mechanics where players can prepare and serve dishes to customers",
+      "acceptanceCriteria": [
+        "Players can select and prepare at least 3 different dishes",
+        "Cooking actions take time to complete",
+        "Completed dishes can be served to customers"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/DishMenu.tsx",
+          "operation": "create",
+          "description": "Create a dish selection menu component that displays at least 3 different dish options (e.g., burger, pizza, pasta) with icons and names. Handle dish selection and trigger backend.prepareDish() when a dish is selected."
+        },
+        {
+          "path": "frontend/src/hooks/useCookingTimer.ts",
+          "operation": "create",
+          "description": "Create a custom hook that manages cooking timers for dishes. Track preparation time (e.g., 5-10 seconds per dish) and emit events when dishes are ready to be served."
+        },
+        {
+          "path": "frontend/src/components/ServingArea.tsx",
+          "operation": "create",
+          "description": "Create a serving area component where completed dishes appear and can be served to customers. Call backend.serveDish() when a player serves a completed dish."
+        },
+        {
+          "path": "frontend/src/components/CookingStation.tsx",
+          "operation": "modify",
+          "description": "Update the CookingStation component to integrate the DishMenu for dish selection and display cooking progress using the useCookingTimer hook. Show visual feedback (e.g., progress bar or animation) during cooking."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Create an upgrade system where players can purchase better equipment or unlock new recipes using earned currency",
+      "acceptanceCriteria": [
+        "Players can spend currency on upgrades",
+        "Upgrades improve cooking speed or dish value",
+        "At least 3 upgradable items are available"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/UpgradeShop.tsx",
+          "operation": "create",
+          "description": "Create an upgrade shop component that displays at least 3 purchasable upgrades (e.g., faster oven, better knife, recipe book) with their costs and benefits. Use the chef icon (frontend/public/assets/generated/chef-icon.dim_96x96.png) for upgrade items. Call backend.purchaseEquipment() when a player buys an upgrade."
+        },
+        {
+          "path": "frontend/src/components/UpgradeCard.tsx",
+          "operation": "create",
+          "description": "Create a reusable upgrade card component that displays an upgrade's name, icon, description, cost, and purchase button. Handle purchase interactions and display locked/unlocked states based on player currency."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the UpgradeShop component into the main game layout, accessible via a button or tab in the UI."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Design a vibrant, playful visual theme with warm colors and cartoon-style graphics",
+      "acceptanceCriteria": [
+        "UI uses a consistent warm color palette throughout",
+        "Typography is friendly and readable",
+        "Layout is clean and organized for easy gameplay"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Update global styles to use a warm color palette (oranges, yellows, reds) with CSS custom properties for primary, secondary, and accent colors. Apply friendly, rounded typography (e.g., Poppins, Nunito) and ensure high contrast for readability."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend Tailwind theme with custom warm color palette (orange-500, yellow-400, red-500) and rounded design tokens (border-radius, shadows). Configure font family for playful, cartoon-style typography."
+        },
+        {
+          "path": "frontend/src/components/GameBoard.tsx",
+          "operation": "modify",
+          "description": "Apply warm color scheme and rounded, playful styles to the GameBoard layout. Ensure all interactive elements use the defined color palette and maintain visual consistency."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Optimize the game interface for touch interactions and smaller screens",
+      "acceptanceCriteria": [
+        "Game controls work with touch/tap interactions",
+        "UI elements are appropriately sized for mobile screens",
+        "Game is responsive and playable on both mobile and desktop"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/GameBoard.tsx",
+          "operation": "modify",
+          "description": "Add responsive layout using Tailwind responsive classes (sm:, md:, lg:) and ensure touch-friendly sizing (minimum 44x44px touch targets). Use onTouchStart/onTouchEnd handlers alongside onClick for cross-device support."
+        },
+        {
+          "path": "frontend/src/components/CookingStation.tsx",
+          "operation": "modify",
+          "description": "Ensure cooking station buttons and interactive elements are large enough for touch input (min 44x44px). Apply responsive sizing and spacing for mobile and desktop viewports."
+        },
+        {
+          "path": "frontend/src/components/UpgradeShop.tsx",
+          "operation": "modify",
+          "description": "Make upgrade cards and purchase buttons touch-friendly with adequate spacing and sizing. Use responsive grid layouts (grid-cols-1 sm:grid-cols-2 lg:grid-cols-3) for different screen sizes."
+        },
+        {
+          "path": "frontend/src/components/MetricsPanel.tsx",
+          "operation": "modify",
+          "description": "Ensure the metrics panel is responsive and readable on small screens. Stack metrics vertically on mobile and horizontally on larger screens."
+        }
+      ]
+    }
+  ]
+}

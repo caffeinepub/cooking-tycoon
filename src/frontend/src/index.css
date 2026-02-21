@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 1rem;
+        --background: 0.98 0.02 50;
+        --foreground: 0.2 0.05 30;
+        --card: 1 0 0;
+        --card-foreground: 0.2 0.05 30;
+        --popover: 1 0 0;
+        --popover-foreground: 0.2 0.05 30;
+        --primary: 0.65 0.20 35;
+        --primary-foreground: 0.99 0 0;
+        --secondary: 0.95 0.05 50;
+        --secondary-foreground: 0.2 0.05 30;
+        --muted: 0.96 0.03 50;
+        --muted-foreground: 0.55 0.03 30;
+        --accent: 0.92 0.08 45;
+        --accent-foreground: 0.2 0.05 30;
+        --destructive: 0.58 0.24 25;
+        --destructive-foreground: 0.99 0 0;
+        --border: 0.90 0.04 45;
+        --input: 0.90 0.04 45;
+        --ring: 0.65 0.20 35;
+        --chart-1: 0.65 0.22 35;
+        --chart-2: 0.75 0.18 60;
+        --chart-3: 0.55 0.15 15;
+        --chart-4: 0.70 0.20 50;
+        --chart-5: 0.60 0.18 25;
+    }
+
+    .dark {
+        --background: 0.15 0.03 30;
+        --foreground: 0.95 0.02 50;
+        --card: 0.20 0.04 30;
+        --card-foreground: 0.95 0.02 50;
+        --popover: 0.18 0.04 30;
+        --popover-foreground: 0.95 0.02 50;
+        --primary: 0.70 0.22 40;
+        --primary-foreground: 0.15 0.03 30;
+        --secondary: 0.25 0.05 35;
+        --secondary-foreground: 0.95 0.02 50;
+        --muted: 0.25 0.04 35;
+        --muted-foreground: 0.65 0.03 40;
+        --accent: 0.30 0.06 40;
+        --accent-foreground: 0.95 0.02 50;
+        --destructive: 0.60 0.22 20;
+        --destructive-foreground: 0.95 0.02 50;
+        --border: 0.30 0.05 35;
+        --input: 0.30 0.05 35;
+        --ring: 0.65 0.18 40;
+        --chart-1: 0.70 0.24 40;
+        --chart-2: 0.80 0.20 65;
+        --chart-3: 0.60 0.18 20;
+        --chart-4: 0.75 0.22 55;
+        --chart-5: 0.65 0.20 30;
+    }
+
+    * {
+        @apply border-border;
+    }
+    body {
+        @apply bg-background text-foreground;
+        font-family: 'Nunito', 'Inter', system-ui, -apple-system, sans-serif;
+    }
+}
+
+@layer utilities {
+    .touch-manipulation {
+        touch-action: manipulation;
+    }
+}

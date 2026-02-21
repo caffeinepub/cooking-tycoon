@@ -1,0 +1,22 @@
+{
+  "backend/main.mo": "Motoko backend actor implementing restaurant management logic with functions to start restaurants, prepare/serve dishes, purchase equipment, and track balances per principal.",
+  "feature_evidence.json": "Feature evidence report documenting five implemented features including restaurant management, cooking mechanics, upgrade system, visual theme, and mobile optimization with associated files and test IDs.",
+  "frontend-file-summaries.txt": "JSON-formatted summaries of all frontend files describing React components, hooks, and configuration for the cooking tycoon game interface.",
+  "frontend/index.css": "Tailwind CSS base styles with custom CSS variables defining a warm color palette (oranges, yellows, reds) in OKLCH format for light and dark themes.",
+  "frontend/index.html": "HTML entry point for the Cooking Tycoon application with viewport meta tag and root div for React mounting.",
+  "frontend/src/App.tsx": "Main React component managing authentication via Internet Identity, restaurant initialization, and tabbed navigation between kitchen and upgrade shop views with loading states.",
+  "frontend/src/components/CookingStation.tsx": "Component displaying the cooking station with dish menu, active cooking timers with progress bars, and automatic completion detection via polling interval.",
+  "frontend/src/components/DishMenu.tsx": "Grid of three cookable dishes (Burger, Pizza, Pasta) showing cost, sale price, profit, and cooking time with buttons to initiate preparation via backend mutation.",
+  "frontend/src/components/GameBoard.tsx": "Main game board component that manages cooking and serving state, displays a kitchen background image, and renders CookingStation and ServingArea child components along with game instructions.",
+  "frontend/src/components/MetricsPanel.tsx": "Displays the player's current balance with a coin icon, fetching data from the backend using useGetBalance hook.",
+  "frontend/src/components/ServingArea.tsx": "Shows completed dishes ready to serve with dish emojis and serve buttons; calls useServeDish mutation to serve dishes to customers and earn money.",
+  "frontend/src/components/UpgradeCard.tsx": "Displays a single equipment upgrade card with cost, efficiency, and purchase button; uses usePurchaseEquipment mutation and checks if player can afford the upgrade.",
+  "frontend/src/components/UpgradeShop.tsx": "Renders the upgrade shop with a grid of UpgradeCard components for available equipment (Fryer, Oven, Mixer) and displays pro tips for players.",
+  "frontend/src/hooks/useActor.ts": "Creates and manages the ICP backend actor based on Internet Identity authentication state, invalidating dependent queries when the actor changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides Internet Identity authentication context with login/logout functionality, identity management, and authentication status tracking using AuthClient.",
+  "frontend/src/hooks/useQueries.ts": "Defines React Query hooks for all backend operations: starting restaurant, getting balance, preparing dishes, serving dishes, and purchasing equipment with toast notifications.",
+  "frontend/src/index.css": "Tailwind CSS configuration with custom CSS variables for light/dark themes, color schemes, and utility classes for the restaurant game UI.",
+  "frontend/src/main.tsx": "Application entry point that sets up React Query and Internet Identity providers, then renders the App component.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration with custom theme extensions including OKLCH color system, custom fonts (Nunito), border radius variables, accordion animations, and plugins for typography, container queries, and animations.",
+  "project_state.json": "Project metadata for a cooking tycoon mobile game defining existing features (restaurant management, cooking mechanics, upgrades, visual theme, mobile optimization) and a pending feature request for implementing a currency system."
+}

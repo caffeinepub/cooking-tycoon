@@ -1,0 +1,120 @@
+{
+  "kind": "build_request",
+  "title": "Create web-based cooking tycoon game",
+  "projectName": "Cooking Tycoon",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a restaurant management game where players run their own cooking business",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2",
+          "msg-5"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Game displays a restaurant kitchen or cooking area",
+        "Players can interact with cooking stations or equipment",
+        "Game shows basic business metrics (money, customers, etc.)"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement a currency system where players earn money from serving dishes",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Backend stores player currency balance",
+        "Currency increases when dishes are served",
+        "Currency balance persists between sessions"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Add cooking mechanics where players can prepare and serve dishes to customers",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Players can select and prepare at least 3 different dishes",
+        "Cooking actions take time to complete",
+        "Completed dishes can be served to customers"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Create an upgrade system where players can purchase better equipment or unlock new recipes using earned currency",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Players can spend currency on upgrades",
+        "Upgrades improve cooking speed or dish value",
+        "At least 3 upgradable items are available"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Design a vibrant, playful visual theme with warm colors (oranges, yellows, reds) and cartoon-style graphics that evoke a fun restaurant atmosphere",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "UI uses a consistent warm color palette throughout",
+        "Typography is friendly and readable",
+        "Layout is clean and organized for easy gameplay"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Optimize the game interface for touch interactions and smaller screens while remaining functional on desktop browsers",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Game controls work with touch/tap interactions",
+        "UI elements are appropriately sized for mobile screens",
+        "Game is responsive and playable on both mobile and desktop"
+      ]
+    }
+  ],
+  "constraints": [
+    "Must be playable in web browsers",
+    "Must use React with TypeScript for frontend",
+    "Must use Motoko for backend game logic and state management"
+  ],
+  "nonGoals": [
+    "Native mobile app development",
+    "Multiplayer features",
+    "Real-time PvP gameplay",
+    "Social media integration",
+    "In-app purchases with real money"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Cartoon-style restaurant kitchen background with cooking stations (kitchen-bg.dim_1200x800.png)",
+      "Simple cooking pot icon in warm colors (cooking-pot-icon.dim_128x128.png)",
+      "Dollar coin or currency icon for game money (coin-icon.dim_64x64.png)",
+      "Chef hat or cooking utensil icon for upgrades (chef-icon.dim_96x96.png)"
+    ],
+    "edits": []
+  }
+}

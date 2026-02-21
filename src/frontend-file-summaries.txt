@@ -1,0 +1,13 @@
+{
+  "frontend/src/App.tsx": "Main application component that handles authentication, restaurant initialization, and renders the game with tabbed navigation between kitchen and upgrade shop.",
+  "frontend/src/hooks/useQueries.ts": "Custom React Query hooks for all backend operations including starting restaurant, fetching balance, preparing dishes, serving dishes, and purchasing equipment with proper error handling and toast notifications.",
+  "frontend/src/components/GameBoard.tsx": "Main game board component that manages cooking and serving state, displays the kitchen background image, and coordinates between cooking station and serving area with corrected import paths.",
+  "frontend/src/components/CookingStation.tsx": "Interactive cooking station that displays available dishes, manages active cooking timers with progress bars, and handles dish preparation workflow with corrected import paths.",
+  "frontend/src/components/DishMenu.tsx": "Displays a menu of three cookable dishes (Burger, Pizza, Pasta) with costs, sale prices, and cooking times, allowing players to start preparing dishes with corrected import paths.",
+  "frontend/src/components/ServingArea.tsx": "Shows completed dishes ready to be served to customers, with animated cards and serve buttons that trigger backend calls to earn money with corrected import paths.",
+  "frontend/src/components/MetricsPanel.tsx": "Compact header component displaying the player's current balance with coin icon, auto-refreshing every 5 seconds.",
+  "frontend/src/components/UpgradeShop.tsx": "Shop interface displaying three purchasable equipment upgrades (Fryer, Oven, Mixer) with descriptions and efficiency ratings with corrected import paths.",
+  "frontend/src/components/UpgradeCard.tsx": "Reusable card component for individual equipment upgrades showing cost, efficiency, description, and purchase button with affordability checks and corrected import paths.",
+  "frontend/src/index.css": "Global styles with warm OKLCH color palette (oranges, yellows, reds) optimized for a playful cooking game aesthetic with Nunito font family.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with warm color tokens, rounded border radii, Nunito font family, and custom shadows for the cooking tycoon theme."
+}

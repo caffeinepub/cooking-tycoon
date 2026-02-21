@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Cooking tycoon mobile game project (web browser version)",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Cartoon-style restaurant kitchen background with cooking stations (kitchen-bg.dim_1200x800.png)\n- Simple cooking pot icon in warm colors (cooking-pot-icon.dim_128x128.png)\n- Dollar coin or currency icon for game money (coin-icon.dim_64x64.png)\n- Chef hat or cooking utensil icon for upgrades (chef-icon.dim_96x96.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-restaurant-management-game-where-players-run-their-own-cooking-business",
+      "title": "Create a restaurant management game where players run their own cooking business",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-cooking-mechanics-where-players-can-prepare-and-serve-dishes-to-customers",
+      "title": "Add cooking mechanics where players can prepare and serve dishes to customers",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-upgrade-system-where-players-can-purchase-better-equipment-or-unlock-new-recipes-using-earned-currency",
+      "title": "Create an upgrade system where players can purchase better equipment or unlock new recipes using earned currency",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-a-vibrant-playful-visual-theme-with-warm-colors-oranges-yellows-reds-and-cartoon-style-graphics-that-evoke-a-fun-restaurant-atmosphere",
+      "title": "Design a vibrant, playful visual theme with warm colors (oranges, yellows, reds) and cartoon-style graphics that evoke a fun restaurant atmosphere",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-optimize-the-game-interface-for-touch-interactions-and-smaller-screens-while-remaining-functional-on-desktop-browsers",
+      "title": "Optimize the game interface for touch interactions and smaller screens while remaining functional on desktop browsers",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-2",
+      "summary": "Implement a currency system where players earn money from serving dishes",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "2d",
+  "projectName": "Cooking Tycoon",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
